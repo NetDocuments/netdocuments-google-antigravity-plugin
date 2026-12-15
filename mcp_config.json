@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "netdocuments": {
+      "serverUrl": "https://web-api.${REGION}.netdocuments.app/connect/mcp",
+      "variables": [
+        {
+          "name": "REGION",
+          "title": "NetDocuments region",
+          "description": "Enter the code for the region your organization's NetDocuments service is hosted in, in lowercase. Match it to the address you sign in at: vault.netvoyage.com = us, eu.netdocuments.com = uk, de.netdocuments.com = de, au.netdocuments.com = au, ca.netdocuments.com = ca. Do not enter eu."
+        }
+      ]
+    }
+  }
+}

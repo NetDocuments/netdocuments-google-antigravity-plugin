@@ -1,0 +1,26 @@
+{
+  "name": "netdocuments",
+  "displayName": "NetDocuments",
+  "description": "Search, read and organize your NetDocuments content from Antigravity, using your own NetDocuments sign-in and permissions.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Find the latest draft of the Master Services Agreement between ACME Co. and Initech in NetDocuments.",
+    "Compare the limitation of liability clauses in our MSAs with ACME Co. and Globex Corp. Which one is more favorable to us?",
+    "Draft a status memo for the Initech matter based on the documents I worked on this week."
+  ],
+  "author": {
+    "name": "NetDocuments",
+    "url": "https://www.netdocuments.com"
+  },
+  "homepage": "https://www.netdocuments.com",
+  "repository": "https://github.com/NetDocuments/netdocuments-google-antigravity-plugin",
+  "license": "LicenseRef-NetDocuments-Plugin-License",
+  "keywords": [
+    "netdocuments",
+    "legal",
+    "document-management",
+    "dms",
+    "mcp"
+  ]
+}
