@@ -48,6 +48,6 @@ When you use this plugin, you direct Antigravity to retrieve NetDocuments conten
 
 For help, contact NetDocuments Support.
 
-## License and trademarks
+## License and Scope
 
-See [LICENSE](LICENSE). NetDocuments is a trademark of NetDocuments Software, Inc. This license grants no rights to NetDocuments trademarks, names or logos.
+The Apache License 2.0 applies solely to the files in this repository. It does not grant rights in NetDocuments' trademarks, trade names, or service marks, except as stated in Section 6 of the License. The hosted NetDocuments service, MCP server, APIs, and underlying platform remain proprietary and are governed by NetDocuments' service terms.
