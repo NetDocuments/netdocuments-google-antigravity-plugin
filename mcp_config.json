@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "netdocuments": {
+    "nd": {
       "serverUrl": "https://web-api.${REGION}.netdocuments.app/connect/mcp",
       "variables": [
         {
