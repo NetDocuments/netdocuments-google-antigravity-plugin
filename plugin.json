@@ -15,7 +15,7 @@
   },
   "homepage": "https://www.netdocuments.com",
   "repository": "https://github.com/NetDocuments/netdocuments-google-antigravity-plugin",
-  "license": "LicenseRef-NetDocuments-Plugin-License",
+  "license": "Apache-2.0",
   "keywords": [
     "netdocuments",
     "legal",
